@@ -1,0 +1,11 @@
+{
+  "bootstrap-sha": "ae12cc0a0a1adb7fb563eac65234688ecf71df21",
+  "packages": {
+    ".": {
+      "release-type": "julia",
+      "bump-minor-pre-major": true,
+      "bump-patch-for-minor-pre-major": true,
+      "include-component-in-tag": false
+    }
+  }
+}

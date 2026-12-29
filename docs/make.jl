@@ -10,7 +10,7 @@ makedocs(;
     sitename = "UniAdminTools.jl",
     format = Documenter.HTML(;
         prettyurls = get(ENV, "CI", "false") == "true",
-        canonical = "https://MilesCranmer.github.io/UniAdminTools.jl",
+        canonical = "https://astroautomata.com/UniAdminTools.jl/dev",
         repolink = "https://github.com/MilesCranmer/UniAdminTools.jl",
         edit_link = "master",
         assets = String[],
